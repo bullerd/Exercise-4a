@@ -1,0 +1,10 @@
+//POST http://localhost:3001/api/notes
+POST http://localhost:3003/api/blogs/
+Content-Type: application/json
+
+{
+    "title": "React app for the rest of us",
+    "author": "Pun Intended",
+    "url": "www.google.com",
+    "likes": 7 
+}
